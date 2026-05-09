@@ -1,0 +1,7 @@
+node_modules
+.next
+.npm-cache
+.verification
+.env*.local
+*.log
+.DS_Store
